@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Автор сайтов — портфолио</title>
+  <meta name="description" content="Портфолио автора сайтов. Создаю сайты под ключ, беру проекты, поддержка." />
+  <style>
+    /* Основные стили */
+    html { scroll-behavior: smooth; }
+    body {
+      margin:0;min-height:100vh;font-family:Arial, sans-serif;color:#111;
+      background: linear-gradient(-45deg, #00ff7f, #ffff00, #1e90ff, #32cd32);
+      background-size: 600% 600%;
+      animation: gradientBG 30s ease infinite;
+    }
+    @fallenAngel_8 gradientBG { 0%{background-position:0% 50%} 50%{background-position:100% 50%} 100%{background-position:0% 50%} }
+
+    header{display:flex;justify-content:space-between;align-items:center;padding:16px 28px;background:rgba(255,255,255,0.4);backdrop-filter:blur(6px);position:sticky;top:0;z-index:20}
+    nav a{margin:0 8px;padding:8px 12px;border-radius:8px;text-decoration:none;background:rgba(255,255,255,0.6);color:#111;font-weight:600;transition:.2s}
+    nav a:hover{background:#7c5cff;color:#fff;transform:scale(1.05)}
+    .btn{display:inline-block;padding:12px 18px;border-radius:12px;font-weight:700;text-decoration:none;transition:.2s;border:none;cursor:pointer}
+    .btn-primary{background:linear-gradient(90deg,#7c5cff,#4da6ff);color:#fff}
+    .btn-primary:hover{transform:scale(1.05)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+    .card{background:rgba(255,255,255,0.6);padding:14px;border-radius:12px;transition:.2s}
+    .card:hover{transform:scale(1.03)}
+    .card img{width:100%;height:160px;object-fit:cover;border-radius:8px}
+    form{display:flex;flex-direction:column;gap:10px}
+    input,textarea{padding:10px;border-radius:8px;border:1px solid #ccc}
+    footer{text-align:center;padding:20px;background:rgba(255,255,255,0.4)}
+
+    /* Тени и небольшая глубина */
+    .card, .btn-primary { box-shadow: 0 10px 30px rgba(0,0,0,0.12); }
+
+    /* --- Анимации появления (reveal) --- */
+    .reveal { opacity: 0; transform: translateY(6px); animation-fill-mode: forwards; animation-duration: 1200ms; animation-timing-function: cubic-bezier(.2,.8,.2,1); animation-delay: var(--delay, 0ms); }
+
+    @fallenAngel_8 slideInLeft { from { opacity:0; transform: translateX(-60px); } to { opacity:1; transform: translateX(0); } }
+    @fallenAngel_8 slideInRight{ from { opacity:0; transform: translateX(60px); } to { opacity:1; transform: translateX(0); } }
+    @fallenAngel_8 slideInUp   { from { opacity:0; transform: translateY(60px); } to { opacity:1; transform: translateY(0); } }
+    @fallenAngel_8 slideInDown { from { opacity:0; transform: translateY(-60px); } to { opacity:1; transform: translateY(0); } }
+
+    .reveal-left { animation-name: slideInLeft; }
+    .reveal-right{ animation-name: slideInRight; }
+    .reveal-up   { animation-name: slideInUp; }
+    .reveal-down { animation-name: slideInDown; }
+
+    /* Немного больше отступов на маленьких экранах */
+    @fallenAngel_8 (max-width:480px){ header{padding:12px} section{padding:28px 16px} }
+
+  </style>
+</head>
+<body>
+  <header>
+    <div style="font-weight:800;font-size:20px" class="reveal reveal-left">Автор сайтов</div>
+    <nav>
+      <a href="#about" class="reveal reveal-up" style="--delay:120ms">Обо мне</a>
+      <a href="#projects" class="reveal reveal-up" style="--delay:240ms">Проекты</a>
+      <a href="#telegram" class="reveal reveal-up" style="--delay:360ms">Telegram</a>
+      <a href="#contact" class="reveal reveal-up" style="--delay:480ms">Связаться</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" style="padding:40px 28px">
+      <h1 class="reveal reveal-left" style="--delay:300ms">Обо мне</h1>
+      <p class="reveal reveal-right" style="--delay:460ms">Я занимаюсь созданием сайтов под ключ: от простых лендингов до сложных веб‑приложений. Моя работа включает дизайн, верстку, адаптацию под все устройства и сопровождение после запуска.</p>
+      <p class="reveal reveal-right" style="--delay:620ms"><strong>Стоимость работ</strong> определяется индивидуально и обсуждается с каждым клиентом отдельно.</p>
+    </section>
+
+    <section id="projects" style="padding:40px 28px">
+      <h2 class="reveal reveal-left" style="--delay:200ms">Примеры работ</h2>
+      <div class="grid">
+        <div class="card reveal reveal-up" style="--delay:340ms">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=80" alt="Лендинг">
+          <h3>Лендинг</h3>
+          <p>Одностраничный сайт для презентации продукта или услуги. Подходит для рекламы и привлечения клиентов.</p>
+        </div>
+        <div class="card reveal reveal-up" style="--delay:460ms">
+          <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1000&q=80" alt="Магазин">
+          <h3>Интернет-магазин</h3>
+          <p>Сайт с каталогом товаров, корзиной и оплатой онлайн. Помогаю сделать удобный и продающий магазин.</p>
+        </div>
+        <div class="card reveal reveal-up" style="--delay:580ms">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1000&q=80" alt="Корпоративный сайт">
+          <h3>Корпоративный сайт</h3>
+          <p>Сайт компании с разделами «О нас», «Услуги», «Контакты». Отличный вариант для бизнеса и имиджа.</p>
+        </div>
+        
+      </div>
+    </section>
+
+    <section id="telegram" style="padding:40px 28px">
+      <h2 class="reveal reveal-left" style="--delay:420ms">Мой Telegram</h2>
+      <p class="reveal reveal-right" style="--delay:580ms"><a href="https://t.me/fallenAngel_8" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Написать @fallenAngel_8</a></p>
+    </section>
+
+    <section id="contact" style="padding:40px 28px">
+      <h2 class="reveal reveal-left" style="--delay:460ms">Связаться со мной</h2>
+      <form action="https://formspree.io/f/ВАШ_КОД" method="POST">
+        <input type="text" name="name" placeholder="Ваше имя" required class="reveal reveal-right" style="--delay:620ms">
+        <input type="email" name="email" placeholder="Ваш email" required class="reveal reveal-right" style="--delay:760ms">
+        <textarea name="message" placeholder="Ваше сообщение" required class="reveal reveal-right" style="--delay:900ms"></textarea>
+        <button type="submit" class="btn btn-primary reveal reveal-up" style="--delay:1040ms">Отправить</button>
+      </form>
+      <p style="margin-top:10px;color:#333;font-size:14px" class="reveal reveal-up" style="--delay:1180ms">Письма будут приходить на: <strong>maksimbabamuratov2@gmail.com</strong></p>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Автор сайтов
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent=new Date().getFullYear();
+
+    /* На загрузке — активируем анимации с задержками (они заданы в inline --delay)
+       + дополнительно подключаем IntersectionObserver, чтобы элементы анимировались при скролле */
+    document.addEventListener('DOMContentLoaded', function () {
+      const reveals = Array.from(document.querySelectorAll('.reveal'));
+
+      // Если элементу не назначено направление, распределим их циклично
+      const directions = ['reveal-left','reveal-right','reveal-up','reveal-down'];
+      reveals.forEach((el,i)=>{
+        if (!el.classList.contains('reveal-left') && !el.classList.contains('reveal-right') && !el.classList.contains('reveal-up') && !el.classList.contains('reveal-down')) {
+          el.classList.add(directions[i % directions.length]);
+        }
+      });
+
+      const io = new IntersectionObserver((entries, obs)=>{
+        entries.forEach(entry=>{
+          if (entry.isIntersecting) {
+            const el = entry.target;
+            el.style.animationPlayState = 'running';
+            obs.unobserve(el);
+          }
+        });
+      }, { threshold: 0.08 });
+
+      reveals.forEach(el=>{
+        el.style.animationPlayState = 'paused';
+        const rect = el.getBoundingClientRect();
+        if (rect.top < (window.innerHeight || document.documentElement.clientHeight) - 30) {
+          el.style.animationPlayState = 'running';
+        } else {
+          io.observe(el);
+        }
+      });
+
+    });
+  </script>
+</body>
+</html>
